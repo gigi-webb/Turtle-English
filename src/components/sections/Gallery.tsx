@@ -1,4 +1,4 @@
-import { Camera, ChevronLeft, ChevronRight } from "lucide-react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { WaveDivider } from "@/components/WaveDivider";
 import { BubbleField, Starfish, Shell } from "@/components/OceanDecor";
@@ -60,10 +60,7 @@ export function Gallery() {
 
       <div className="relative mx-auto max-w-6xl px-5 md:px-8">
         <div className="text-center">
-          <span className="inline-flex items-center gap-2 rounded-full bg-turtle-ice px-4 py-1.5 font-body text-sm font-bold text-turtle-cobalt">
-            <Camera size={16} /> Khoảnh khắc thực tế
-          </span>
-          <h2 className="font-heading mt-4 text-3xl font-semibold text-turtle-navy md:text-4xl">
+          <h2 className="font-heading text-3xl font-semibold text-turtle-navy md:text-4xl">
             Hình ảnh từ lớp học của Turtle English
           </h2>
           <p className="mx-auto mt-3 max-w-2xl font-body text-turtle-navy/70">
