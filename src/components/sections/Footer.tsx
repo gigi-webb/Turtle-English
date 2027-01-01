@@ -1,6 +1,6 @@
 import { Turtle } from "@/components/Turtle";
 import { BrandWordmark } from "@/components/BrandWordmark";
-import { MapPin, Phone, Mail } from "lucide-react";
+import { Phone, Mail } from "lucide-react";
 import { BubbleField, Seaweed, Coral } from "@/components/OceanDecor";
 
 function FacebookIcon() {
@@ -70,10 +70,6 @@ export function Footer() {
         <div>
           <h4 className="font-heading font-semibold text-white">Liên hệ</h4>
           <ul className="mt-3 space-y-3 font-body text-sm text-white/60">
-            <li className="flex items-start gap-2">
-              <MapPin size={16} className="mt-0.5 shrink-0 text-turtle-lime" />
-              221 Nguyễn Văn Linh, Quận 7, TP. Hồ Chí Minh
-            </li>
             <li className="flex items-center gap-2">
               <Phone size={16} className="shrink-0 text-turtle-lime" /> 0982 655 571
             </li>
