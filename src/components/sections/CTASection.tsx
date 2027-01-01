@@ -10,7 +10,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { Turtle } from "@/components/Turtle";
-import { PartyPopper } from "lucide-react";
+import { PartyPopper, MessageCircle, Send } from "lucide-react";
 import { WaveDivider } from "@/components/WaveDivider";
 import { BubbleField, Fish, Seaweed, Coral } from "@/components/OceanDecor";
 
@@ -57,11 +57,31 @@ export function CTASection() {
             <div className="flex flex-col items-center py-10 text-center">
               <PartyPopper className="h-12 w-12 text-turtle-sunshine" />
               <h3 className="font-heading mt-4 text-xl font-semibold text-turtle-navy">
-                Cảm ơn ba mẹ đã đăng ký!
+                Cảm ơn bạn đã đăng ký!
               </h3>
-              <p className="mt-2 font-body text-sm text-turtle-navy/70">
-                Turtle English sẽ liên hệ lại trong thời gian sớm nhất để sắp xếp buổi test trình độ cho con.
+              <p className="mt-2 max-w-md font-body text-sm text-turtle-navy/70">
+                Chúng tôi đã nhận thông tin của bạn. Vì lượng đăng ký lớn, chúng tôi sẽ liên hệ lại
+                trong vòng 24h tiếp theo. Nếu bạn cần liên hệ trực tiếp, vui lòng truy cập Facebook
+                Messenger hoặc Zalo của trung tâm để được hỗ trợ ngay lập tức.
               </p>
+              <div className="mt-5 flex flex-col gap-3 sm:flex-row">
+                <a
+                  href="https://www.facebook.com/profile.php?id=61598200746763&locale=vi_VN"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="tap-ripple interactive-pop inline-flex h-11 items-center justify-center gap-2 rounded-full bg-[#1877F2] px-5 font-body text-sm font-semibold text-white transition-transform duration-150 hover:bg-[#1566d8] active:scale-95"
+                >
+                  <Send size={18} /> Facebook Messenger
+                </a>
+                <a
+                  href="https://zalo.me/0982655571"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="tap-ripple interactive-pop inline-flex h-11 items-center justify-center gap-2 rounded-full bg-[#0068FF] px-5 font-body text-sm font-semibold text-white transition-transform duration-150 hover:bg-[#0057d6] active:scale-95"
+                >
+                  <MessageCircle size={18} /> Zalo: 0982 655 571
+                </a>
+              </div>
             </div>
           ) : (
             <form
@@ -111,9 +131,6 @@ export function CTASection() {
               >
                 Gửi đăng ký
               </Button>
-              <p className="text-center font-body text-xs text-turtle-navy/50 sm:col-span-2">
-                * Đây là bản demo giao diện, biểu mẫu chưa được kết nối gửi dữ liệu thật.
-              </p>
             </form>
           )}
         </div>
