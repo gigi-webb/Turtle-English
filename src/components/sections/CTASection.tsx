@@ -1,4 +1,5 @@
 import { useState } from "react";
+import confetti from "canvas-confetti";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -13,6 +14,42 @@ import { Turtle } from "@/components/Turtle";
 import { PartyPopper, MessageCircle, Send } from "lucide-react";
 import { WaveDivider } from "@/components/WaveDivider";
 import { BubbleField, Fish, Seaweed, Coral } from "@/components/OceanDecor";
+
+const TURTLE_CONFETTI_COLORS = ["#00C27A", "#00D4FF", "#FFD400", "#FF5C8A", "#1877F2"];
+
+function fireCelebrationConfetti() {
+  const duration = 2200;
+  const end = Date.now() + duration;
+
+  confetti({
+    particleCount: 90,
+    spread: 100,
+    origin: { y: 0.6 },
+    colors: TURTLE_CONFETTI_COLORS,
+    startVelocity: 45,
+  });
+
+  (function frame() {
+    confetti({
+      particleCount: 3,
+      angle: 60,
+      spread: 55,
+      origin: { x: 0, y: 0.65 },
+      colors: TURTLE_CONFETTI_COLORS,
+    });
+    confetti({
+      particleCount: 3,
+      angle: 120,
+      spread: 55,
+      origin: { x: 1, y: 0.65 },
+      colors: TURTLE_CONFETTI_COLORS,
+    });
+
+    if (Date.now() < end) {
+      requestAnimationFrame(frame);
+    }
+  })();
+}
 
 export function CTASection() {
   const [submitted, setSubmitted] = useState(false);
@@ -89,6 +126,7 @@ export function CTASection() {
               onSubmit={(e) => {
                 e.preventDefault();
                 setSubmitted(true);
+                fireCelebrationConfetti();
               }}
             >
               <div className="sm:col-span-2">
