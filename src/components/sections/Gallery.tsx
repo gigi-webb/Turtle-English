@@ -61,7 +61,7 @@ export function Gallery() {
       <div className="relative mx-auto max-w-6xl px-5 md:px-8">
         <div className="text-center">
           <h2 className="font-heading text-3xl font-semibold text-turtle-navy md:text-4xl">
-            Hình ảnh từ lớp học của Turtle English
+            Lớp học của Turtle English
           </h2>
           <p className="mx-auto mt-3 max-w-2xl font-body text-turtle-navy/70">
             Phụ huynh có thể ghé thăm trung tâm hoặc tham gia buổi học thử để tận mắt chứng kiến con học
