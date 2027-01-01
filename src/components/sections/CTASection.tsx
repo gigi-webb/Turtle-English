@@ -106,17 +106,17 @@ export function CTASection() {
                   href="https://www.facebook.com/profile.php?id=61598200746763&locale=vi_VN"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="tap-ripple interactive-pop inline-flex h-11 items-center justify-center gap-2 rounded-full bg-[#1877F2] px-5 font-body text-sm font-semibold text-white transition-transform duration-150 hover:bg-[#1566d8] active:scale-95"
+                  className="tap-ripple interactive-pop inline-flex h-12 items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#1877F2] to-[#00C6FF] px-6 font-body text-sm font-bold text-white shadow-lg shadow-[#1877F2]/40 ring-2 ring-[#1877F2]/20 transition-transform duration-150 hover:scale-105 hover:shadow-xl active:scale-95"
                 >
-                  <Send size={18} /> Facebook Messenger
+                  <Send size={20} /> Facebook Messenger
                 </a>
                 <a
                   href="https://zalo.me/0777731347"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="tap-ripple interactive-pop inline-flex h-11 items-center justify-center gap-2 rounded-full bg-[#0068FF] px-5 font-body text-sm font-semibold text-white transition-transform duration-150 hover:bg-[#0057d6] active:scale-95"
+                  className="tap-ripple interactive-pop inline-flex h-12 items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#00C27A] to-[#A3E635] px-6 font-body text-sm font-bold text-white shadow-lg shadow-[#00C27A]/40 ring-2 ring-[#00C27A]/20 transition-transform duration-150 hover:scale-105 hover:shadow-xl active:scale-95"
                 >
-                  <MessageCircle size={18} /> Zalo: 0777 731 347
+                  <MessageCircle size={20} /> Zalo: 0777 731 347
                 </a>
               </div>
             </div>
