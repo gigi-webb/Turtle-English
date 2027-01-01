@@ -14,7 +14,7 @@ const rows = [
     icon: Tag,
     title: "Mức học phí",
     them: "Giá thay đổi tuỳ gói, thường phải hỏi mới biết",
-    us: "CHỈ 89.000đ/buổi (45 phút) cho lớp 1:4 học viên — riêng nhóm luyện thi chứng chỉ (Cambridge · IELTS · Duolingo) được giảm 25% học phí sau khi hoàn thành bài test đầu vào và nhận lộ trình cá nhân hoá",
+    us: "Đồng giá 89.000đ/buổi (45 phút) cho lớp tiêu chuẩn 1:4 học viên, áp dụng mọi trình độ: Kids · Cambridge · IELTS · Duolingo",
   },
   {
     icon: Gamepad2,
