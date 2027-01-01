@@ -17,7 +17,7 @@ const faqs = [
   },
   {
     q: "Học phí có phát sinh thêm không?",
-    a: "Không. Với lớp tiêu chuẩn, học phí đồng giá 89.000đ/buổi, đóng theo số buổi ba mẹ chọn mỗi tháng. Với lớp luyện chứng chỉ, học phí được báo rõ ràng ngay sau buổi test, không phát sinh thêm.",
+    a: "Không. Với lớp tiêu chuẩn, học phí đồng giá 89.000đ/buổi, đóng theo số buổi ba mẹ chọn mỗi tháng. Với nhóm luyện thi chứng chỉ (Cambridge, IELTS, Duolingo), học phí được giảm 25% sau khi con hoàn thành bài test đầu vào và nhận lộ trình cá nhân hoá — mức giá cụ thể được báo rõ ràng, không phát sinh thêm.",
   },
   {
     q: "Có bắt buộc đóng học phí theo quý hoặc theo năm không?",

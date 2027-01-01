@@ -109,11 +109,14 @@ export function Pricing() {
               <span className="font-body text-xl font-semibold text-turtle-navy/40 line-through">
                 159.000đ
               </span>
-              <span className="font-heading text-5xl font-bold text-turtle-purple">89.000đ</span>
+              <span className="font-heading text-5xl font-bold text-turtle-purple">119.000đ</span>
               <span className="pb-1 font-body font-semibold text-turtle-navy/60">/ học viên / buổi</span>
             </div>
+            <p className="mt-1 font-body text-xs font-semibold text-turtle-coral">
+              Giảm 25% học phí sau khi hoàn thành bài test đầu vào
+            </p>
             <p className="mt-1 font-body text-sm text-turtle-navy/60">
-              Cùng mức giá như lớp Kids — lộ trình cụ thể được tư vấn sau khi test trình độ đầu vào
+              Lộ trình học được cá nhân hoá theo kết quả test trình độ đầu vào
             </p>
 
             <ul className="mt-6 space-y-3 font-body text-sm text-turtle-navy/80">
