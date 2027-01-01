@@ -121,9 +121,6 @@ export function Pricing() {
                 <Check size={18} className="shrink-0 text-turtle-purple" /> Test trình độ đầu vào miễn phí
               </li>
               <li className="flex items-center gap-2.5">
-                <Users size={18} className="shrink-0 text-turtle-purple" /> Lớp nhóm cố định 4 học viên, 45 phút/buổi
-              </li>
-              <li className="flex items-center gap-2.5">
                 <Check size={18} className="shrink-0 text-turtle-purple" /> Giáo viên theo sát mục tiêu điểm số của con
               </li>
               <li className="flex items-center gap-2.5">
