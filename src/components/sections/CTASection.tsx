@@ -111,12 +111,12 @@ export function CTASection() {
                   <Send size={18} /> Facebook Messenger
                 </a>
                 <a
-                  href="https://zalo.me/0982655571"
+                  href="https://zalo.me/0777731347"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="tap-ripple interactive-pop inline-flex h-11 items-center justify-center gap-2 rounded-full bg-[#0068FF] px-5 font-body text-sm font-semibold text-white transition-transform duration-150 hover:bg-[#0057d6] active:scale-95"
                 >
-                  <MessageCircle size={18} /> Zalo: 0982 655 571
+                  <MessageCircle size={18} /> Zalo: 0777 731 347
                 </a>
               </div>
             </div>
