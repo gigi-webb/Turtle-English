@@ -105,18 +105,15 @@ export function Pricing() {
               Cambridge · IELTS · Duolingo English Test
             </p>
 
-            <div className="mt-6 flex flex-wrap items-end gap-x-3 gap-y-1">
-              <span className="font-body text-xl font-semibold text-turtle-navy/40 line-through">
-                159.000đ
+            <div className="mt-6 flex flex-wrap items-end gap-x-2 gap-y-1">
+              <span className="rounded-full bg-turtle-coral/10 px-3 py-1 font-heading text-sm font-bold text-turtle-coral">
+                Ưu đãi hiện tại: Giảm 25% học phí
               </span>
-              <span className="font-heading text-5xl font-bold text-turtle-purple">119.000đ</span>
-              <span className="pb-1 font-body font-semibold text-turtle-navy/60">/ học viên / buổi</span>
             </div>
-            <p className="mt-1 font-body text-xs font-semibold text-turtle-coral">
-              Giảm 25% học phí sau khi hoàn thành bài test đầu vào
-            </p>
-            <p className="mt-1 font-body text-sm text-turtle-navy/60">
-              Lộ trình học được cá nhân hoá theo kết quả test trình độ đầu vào
+            <p className="mt-2 font-body text-sm text-turtle-navy/60">
+              Nhóm luyện thi đạt chứng chỉ nhận giá ưu đãi sau khi hoàn thành bài test đầu vào và
+              nhận lộ trình cá nhân hoá — mức học phí cụ thể sẽ được tư vấn, báo rõ tuỳ theo lộ
+              trình học của con.
             </p>
 
             <ul className="mt-6 space-y-3 font-body text-sm text-turtle-navy/80">
