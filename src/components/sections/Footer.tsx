@@ -1,6 +1,6 @@
 import { Turtle } from "@/components/Turtle";
 import { BrandWordmark } from "@/components/BrandWordmark";
-import { Phone, Mail } from "lucide-react";
+import { Phone, Mail, MessageCircle } from "lucide-react";
 import { BubbleField, Seaweed, Coral } from "@/components/OceanDecor";
 
 function FacebookIcon() {
@@ -72,6 +72,9 @@ export function Footer() {
           <ul className="mt-3 space-y-3 font-body text-sm text-white/60">
             <li className="flex items-center gap-2">
               <Phone size={16} className="shrink-0 text-turtle-lime" /> 0982 655 571
+            </li>
+            <li className="flex items-center gap-2">
+              <MessageCircle size={16} className="shrink-0 text-turtle-lime" /> Zalo: 0777 731 347
             </li>
             <li className="flex items-center gap-2">
               <Mail size={16} className="shrink-0 text-turtle-lime" /> vntr30.vnyouth@gmail.com
